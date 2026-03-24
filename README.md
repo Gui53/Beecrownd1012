@@ -1,7 +1,11 @@
-# BeeCrownd1011
+# BeeCrownd1012
 
-Desenvolver um sistema que leia um valor de ponto flutuante, representando o raio de uma esfera. Em seguida, o programa deve calcular o volume da esfera utilizando a fórmula:
+Desenvolver um sistema que leia três valores de ponto flutuante, representando A, B e C. Em seguida, o programa deve calcular e exibir as seguintes áreas:
 
-Volume = (4/3) × π × raio³, considerando o valor de π igual a 3.14159.
+Triângulo retângulo com base A e altura C
+Círculo de raio C (considerando π = 3.14159)
+Trapézio com bases A e B e altura C
+Quadrado de lado B
+Retângulo com lados A e B
 
-Ao final, o sistema deve exibir o resultado do volume conforme o formato especificado, garantindo a precisão adequada e exibindo apenas o valor, seguido de uma quebra de linha.
+Os resultados devem ser apresentados conforme o formato especificado, com a precisão adequada e cada valor em uma nova linha.
